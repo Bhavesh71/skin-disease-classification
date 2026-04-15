@@ -1,0 +1,49 @@
+{
+  "tag": "lesion_only_split_90_10",
+  "threshold": 0.26672086119651794,
+  "train": {
+    "split": "train",
+    "threshold": 0.2667,
+    "accuracy": 0.9422,
+    "auc": 0.9964,
+    "precision": 0.8676,
+    "recall": 0.995,
+    "f1": 0.927,
+    "sensitivity": 0.995,
+    "specificity": 0.9114,
+    "tp": 8357,
+    "tn": 13123,
+    "fp": 1275,
+    "fn": 42
+  },
+  "val": {
+    "split": "val",
+    "threshold": 0.2667,
+    "accuracy": 0.8208,
+    "auc": 0.9134,
+    "precision": 0.7123,
+    "recall": 0.8682,
+    "f1": 0.7826,
+    "sensitivity": 0.8682,
+    "specificity": 0.7928,
+    "tp": 817,
+    "tn": 1263,
+    "fp": 330,
+    "fn": 124
+  },
+  "test": {
+    "split": "test",
+    "threshold": 0.2667,
+    "accuracy": 0.7816,
+    "auc": 0.8786,
+    "precision": 0.7145,
+    "recall": 0.8729,
+    "f1": 0.7858,
+    "sensitivity": 0.8729,
+    "specificity": 0.7042,
+    "tp": 2480,
+    "tn": 2359,
+    "fp": 991,
+    "fn": 361
+  }
+}

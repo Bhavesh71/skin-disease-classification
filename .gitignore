@@ -1,0 +1,23 @@
+# Data
+data/
+
+# Model weights
+models/
+
+# Others
+Website/
+skin_cancer_env/
+extras/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pth
+*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

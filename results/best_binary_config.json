@@ -1,0 +1,10 @@
+{
+  "preprocessing": "full_image",
+  "split": "split_70_30",
+  "threshold": 0.4292772710323334,
+  "ens_test_auc": 0.8907,
+  "ens_test_acc": 0.8007,
+  "ens_test_f1": 0.7992,
+  "eff_checkpoint": "d:\\skin_cancer_project\\models\\binary\\full_image\\split_70_30\\efficientnet_best.pth",
+  "dense_checkpoint": "d:\\skin_cancer_project\\models\\binary\\full_image\\split_70_30\\densenet_best.pth"
+}
